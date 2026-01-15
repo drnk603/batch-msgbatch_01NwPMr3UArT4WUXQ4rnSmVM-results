@@ -1,33 +1,67 @@
 <!DOCTYPE html><html lang="nl"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/thank_you.html",
+      "url": "https://domain.com/thank_you.html",
+      "name": "domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "inLanguage": "nl"
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+</head>
  <body>
-  <header class="l-header" role="banner">
-   <div class="l-container">
-    <nav class="c-nav" role="navigation" aria-label="Hauptnavigation">
-     <div class="c-nav__brand">
-      <a href="/" aria-label="ReiseWunder Startseite"> 
-       <svg class="c-nav__logo" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <header class="dr-header" aria-label="Primary">
+  <div class="dr-header-shell">
+    <div class="dr-header-inner">
+      <div class="dr-header-brand">
+        <div class="dr-header-logo" aria-label="ReiseWunder">
+          <svg class="c-nav__logo" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <rect width="150" height="40" rx="4" fill="#4A148C"></rect> <text x="75" y="26" font-family="Zilla Slab, serif" font-size="18" font-weight="700" fill="#C6FF00" text-anchor="middle">ReiseWunder</text>
-       </svg> 
-      </a>
-     </div>
-     <button class="c-nav__toggle" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation umschalten"><span class="c-nav__toggle-icon"></span></button>
-     <div class="c-nav__collapse" id="navbarNav">
-      <ul class="c-nav__list" role="list">
-       <li class="c-nav__item"><a class="c-nav__link is-active" href="/" aria-current="page">Startseite</a></li>
-       <li class="c-nav__item"><a class="c-nav__link" href="about.html">Über uns</a></li>
-       <li class="c-nav__item"><a class="c-nav__link" href="services.html">Leistungen</a></li>
-      </ul>
-      <a href="#contact-form" class="c-button c-button--primary c-nav__cta">Jetzt anfragen</a>
-     </div>
-    </nav>
-   </div>
-  </header>
+       </svg>
+        </div>
+      </div>
+      <nav class="dr-nav" aria-label="Main navigation">
+        <ul class="dr-nav-list">
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li>
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li>
+          <li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+        </ul>
+      </nav>
+      <button class="dr-nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="dr-nav-toggle-bar"></span>
+        <span class="dr-nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
   <main>
    <section class="hero-section py-5 text-center" data-aos="fade-up">
     <div class="container py-md-5">
@@ -51,48 +85,48 @@
     </div>
    </section>
   </main>
-  <footer class="l-footer" role="contentinfo">
-   <div class="l-container">
-    <div class="l-footer__grid">
-     <div class="l-footer__brand">
-      <svg class="l-footer__logo" width="150" height="40" viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-       <rect width="150" height="40" rx="4" fill="#C6FF00"></rect> <text x="75" y="26" font-family="Zilla Slab, serif" font-size="18" font-weight="700" fill="#4A148C" text-anchor="middle">ReiseWunder</text>
-      </svg>
-      <p class="l-footer__tagline">Ihre Traumreise beginnt hier. Entdecken Sie Deutschland mit Leidenschaft und Expertise.</p>
-     </div>
-     <nav class="l-footer__nav" aria-label="Footer-Navigation">
-      <h3 class="l-footer__heading">Navigation</h3>
-      <ul class="l-footer__list" role="list">
-       <li><a href="/" class="l-footer__link">Startseite</a></li>
-       <li><a href="about.html" class="l-footer__link">Über uns</a></li>
-       <li><a href="services.html" class="l-footer__link">Leistungen</a></li>
-      </ul>
-     </nav>
-     <div class="l-footer__legal">
-      <h3 class="l-footer__heading">Rechtliches</h3>
-      <ul class="l-footer__list" role="list">
-       <li><a href="privacy.html" class="l-footer__link">Datenschutzerklärung</a></li>
-       <li><a href="terms_and_conditions.html" class="l-footer__link">Allgemeine Geschäftsbedingungen</a></li>
-       <li><a href="terms_of_services.html" class="l-footer__link">Nutzungsbedingungen</a></li>
-       <li><a href="cookie_policy.html" class="l-footer__link">Cookie-Richtlinie</a></li>
-      </ul>
-     </div>
-     <div class="l-footer__contact">
-      <h3 class="l-footer__heading">Kontakt</h3>
-      <address class="l-footer__address">
-       <p>ReiseWunder GmbH</p>
-       <p>Friedrichstraße 127</p>
-       <p>10117 Berlin, Deutschland</p>
-       <p><a href="tel:+493089764532" class="l-footer__link">+49 30 89764532</a></p>
-       <p><a href="mailto:info@domain.com" class="l-footer__link">info@domain.com</a></p>
-      </address>
-     </div>
+  <footer class="dr-footer" aria-label="Footer">
+  <div class="dr-footer-shell">
+    <div class="dr-footer-main">
+      <div class="dr-footer-brand-block" aria-label="domain">
+        <div class="dr-footer-brand-name">domain</div>
+        <p class="dr-footer-disclaimer">The information provided on domain.com is for general informational purposes only and does not constitute legal, financial, or professional advice. domain makes no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of any information on domain.com. Any reliance you place on such information is strictly at your own risk, and domain shall not be liable for any loss or damage arising from your use of domain.com.</p>
+      </div>
+      <div class="dr-footer-links-blocwrap">
+        <div class="dr-footer-nav-block" aria-label="Main navigation">
+          <h2 class="dr-footer-heading">Navigate</h2>
+          <ul class="dr-footer-nav-list">
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./index.html">Home</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./about.html">About</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./services.html">Services</a></li>
+          </ul>
+        </div>
+        <div class="dr-footer-legal-block" aria-label="Legal">
+          <h2 class="dr-footer-heading">Legal</h2>
+          <ul class="dr-footer-legal-list">
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./cookie_policy.html">Cookie Policy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./privacy.html">Privacy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./services.html">Services</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_and_conditions.html">Terms And Conditions</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_of_services.html">Terms Of Services</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
-    <div class="l-footer__bottom">
-     <p class="l-footer__copyright">© 2025 ReiseWunder GmbH. Alle Rechte vorbehalten.</p>
+    <div class="dr-footer-bottom">
+      <p class="dr-footer-copy">© <span class="dr-footer-copy-domain">domain</span>. All rights reserved.</p>
     </div>
-   </div>
-  </footer>
+  </div>
+</footer>
   <script src="script.js" defer=""></script>
  
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
+<script src="./consent.js"></script>
 </body></html>

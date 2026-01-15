@@ -150,7 +150,7 @@
         }
         if (!hash || hash === '#' || hash === '!') return;
         const currentPath = window.location.pathname;
-        const isHome = currentPath === '/' || currentPath === '/index.html' || currentPath.match(//$/);
+        const isHome = currentPath === '/' || currentPath === '/index.html' || currentPath.match(/\/$/);
         const linkPath = href.indexOf('/#') === 0 ? '/' : currentPath;
         if (!isHome && linkPath === '/') return;
         e.preventDefault();
